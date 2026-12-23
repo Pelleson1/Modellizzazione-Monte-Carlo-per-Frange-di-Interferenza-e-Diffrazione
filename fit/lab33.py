@@ -5,7 +5,7 @@ from scipy.stats import chi2
 def fun(x, m, q):
     return m * x + q
 
-name = "R3_fit.txt"
+name = "R1_fit.txt"
 
 data = np.genfromtxt(
     name,
@@ -87,7 +87,7 @@ ax1.errorbar(
     zorder=3
 )
 
-ax1.set_title(r"Caratteristica $I$-$V$ e analisi dei residui ($R_3$)", fontsize=11)
+ax1.set_title(r"Caratteristica $I$-$V$ e analisi dei residui ($R_1$)", fontsize=11)
 ax1.set_ylabel(r"Corrente $I$ (mA)", fontsize=10)
 ax1.grid(True, linestyle="--", alpha=0.5, linewidth=0.7)
 ax1.legend(loc="upper left", frameon=True, fontsize=9)
